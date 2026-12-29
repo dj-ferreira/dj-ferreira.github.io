@@ -90,10 +90,10 @@ section{padding:clamp(76px,10vw,150px) var(--lado);position:relative}
 .pas h3{font-size:clamp(34px,5vw,76px);line-height:1.16}
 .pas svg{width:100%;height:92px;display:block;margin-top:14px}
 /* lyric */
-.lyr .gr{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:50px 80px;align-items:center}
-.tel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:center}
-.tel figure{border-radius:20px;overflow:hidden;border:1px solid #3a382f;background:var(--k2)}
-.tel figure:nth-child(2){transform:translateY(34px)}
+.lyr .gr{display:grid;grid-template-columns:minmax(0,1fr);gap:44px}
+.tel{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;align-items:start}
+.tel figure{position:relative;border-radius:20px;overflow:hidden;border:1px solid #3a382f;background:var(--k2)}
+.vs{position:relative}.vs button{position:absolute;left:12px;right:12px;bottom:12px;min-height:44px;border:0;border-radius:999px;background:var(--y);color:#000;font:700 16px/1 var(--b);cursor:pointer}.vs.som button{display:none}.vs button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .tel video{width:100%;aspect-ratio:9/16;object-fit:cover;display:block}
 .tel figcaption{padding:12px 14px 14px;font-size:15px;line-height:1.35;color:var(--g)}.tel figcaption b{display:block;color:#fff}
 /* pacotes */
@@ -130,13 +130,14 @@ footer{padding:46px var(--lado) 110px;display:flex;flex-wrap:wrap;gap:20px 40px;
 .bar div{min-width:0;margin-right:auto;line-height:1.25}.bar b,.bar small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.bar small{color:var(--g);font-size:15px}.bar .bt{min-height:48px;padding:8px 22px;flex:none}
 .sobe{opacity:0;transform:translateY(34px)}.sobe.vi{opacity:1;transform:none;transition:opacity .6s,transform .7s cubic-bezier(.2,.8,.2,1)}
 @media(max-width:900px){
+.tel{grid-template-columns:repeat(3,minmax(0,1fr))}
 .mn{display:block}.nav{gap:8px}.nav nav{display:none;position:absolute;inset:100% 0 auto;background:#000;flex-direction:column;gap:0;padding:8px var(--lado) 24px}.ab nav{display:flex}.nav nav a{font-size:22px;padding:14px 0;border-bottom:1px solid #35332c}
-.sons .cab,.beat .gr,.lyr .gr,.duv .gr,.fim .gr{grid-template-columns:minmax(0,1fr)}
+.sons .cab,.beat .gr,.duv .gr,.fim .gr{grid-template-columns:minmax(0,1fr)}
 .dor{grid-template-columns:minmax(0,1fr)}.pcs{grid-template-columns:minmax(0,1fr)}
 .fx{grid-template-columns:60px minmax(0,1fr) auto;gap:6px 16px}.fx canvas{grid-column:2/4;grid-row:2;height:38px}
 .pas li{grid-template-columns:minmax(0,1fr);gap:6px}}
 @media(max-width:560px){body{font-size:17px}.nav .bt{padding:8px 15px;font-size:15px;white-space:nowrap}.nav img{height:36px}.topo .bt{width:100%}.pads{gap:12px}.pad{padding:16px;aspect-ratio:1.1}
-.tel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(var(--lado)*-1);padding:0 var(--lado) 6px}.tel figure{flex:0 0 66%;scroll-snap-align:center}.tel figure:nth-child(2){transform:none}
+.tel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(var(--lado)*-1);padding:0 var(--lado) 6px}.tel figure{flex:0 0 66%;scroll-snap-align:center}
 .pc{padding:26px 22px}.bar{flex-wrap:wrap;gap:10px 12px}.bar div{flex:1;margin:0}.bar .bt{width:100%;font-size:16px}}
 @media(max-width:339px){.nav .bt{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.sobe{opacity:1;transform:none}}
@@ -184,12 +185,14 @@ footer{padding:46px var(--lado) 110px;display:flex;flex-wrap:wrap;gap:20px 40px;
 </div></section>
 
 <section class="lyr" id="lyric"><div class="in gr">
-<div class="sobe"><h2>Teu som também precisa <em>aparecer</em></h2><p class="lead">Lyric video com a tua cara, letra na batida e versão em pé pro Reels. Esses aqui eu já fiz.</p>
+<div class="sobe"><h2>Teu som também precisa <em>aparecer</em></h2><p class="lead">Lyric video com a tua cara, letra na batida e versão em pé pro Reels. Esses aqui eu já fiz: aperta e vê com som.</p>
 <div class="ac"><a class="bt zy" data-z="Salve, DJ Ferreira! Vi os lyric videos no site e quero um pro meu som.">Quero um lyric video</a></div></div>
 <div class="tel">
-<figure><video muted loop playsinline preload="none" poster="video/a-madame.jpg" src="video/a-madame.mp4" aria-label="Lyric video A Madame"></video><figcaption><b>A Madame</b>MC Rei Megatron</figcaption></figure>
-<figure><video muted loop playsinline preload="none" poster="video/eu-to-bolado.jpg" src="video/eu-to-bolado.mp4" aria-label="Lyric video Eu Tô Bolado"></video><figcaption><b>Eu Tô Bolado</b>MC Gustavo da Mooca part. MC Choque Royal</figcaption></figure>
-<figure><video muted loop playsinline preload="none" poster="video/terra-da-garoa.jpg" src="video/terra-da-garoa.mp4" aria-label="Lyric video Terra da Garoa"></video><figcaption><b>Terra da Garoa</b>MC Gustavo da Mooca</figcaption></figure></div>
+<figure><div class="vs"><video muted loop playsinline preload="none" poster="video/audi-ou-rr.jpg" src="video/audi-ou-rr.mp4" data-c="video/audi-ou-rr-completo.mp4" aria-label="Lyric video Audi ou RR"></video><button type="button" aria-label="Ver Audi ou RR com som">Ver com som</button></div><figcaption><b>Audi ou RR</b>MC Léo da Baixada</figcaption></figure>
+<figure><div class="vs"><video muted loop playsinline preload="none" poster="video/bota-na-taca.jpg" src="video/bota-na-taca.mp4" data-c="video/bota-na-taca-completo.mp4" aria-label="Lyric video Bota na Taça"></video><button type="button" aria-label="Ver Bota na Taça com som">Ver com som</button></div><figcaption><b>Bota na Taça</b>MC Daleste e Felipinho JK, 2013</figcaption></figure>
+<figure><div class="vs"><video muted loop playsinline preload="none" poster="video/ostentacao.jpg" src="video/ostentacao.mp4" data-c="video/ostentacao-completo.mp4" aria-label="Lyric video Ostentação Fora do Normal"></video><button type="button" aria-label="Ver Ostentação Fora do Normal com som">Ver com som</button></div><figcaption><b>Ostentação Fora do Normal</b>MC Léo da Baixada e MC Daleste, 2012</figcaption></figure>
+<figure><div class="vs"><video muted loop playsinline preload="none" poster="video/terra-da-garoa.jpg" src="video/terra-da-garoa.mp4" data-c="video/terra-da-garoa-completo.mp4" aria-label="Lyric video Terra da Garoa"></video><button type="button" aria-label="Ver Terra da Garoa com som">Ver com som</button></div><figcaption><b>Terra da Garoa</b>MC Gustavo da Mooca, lança em 2027</figcaption></figure>
+<figure><div class="vs"><video muted loop playsinline preload="none" poster="video/conforto-de-patrao.jpg" src="video/conforto-de-patrao.mp4" data-c="video/conforto-de-patrao-completo.mp4" aria-label="Lyric video Conforto de Patrão"></video><button type="button" aria-label="Ver Conforto de Patrão com som">Ver com som</button></div><figcaption><b>Conforto de Patrão</b>MC Léo da Baixada</figcaption></figure></div>
 </div></section>
 
 <section class="pac" id="pacotes"><div class="in">
@@ -241,7 +244,7 @@ const linhas=$$('.fx');
 const pinta=i=>{const c=$('canvas',linhas[i]),d=Math.min(2,devicePixelRatio||1),w=c.clientWidth,h=c.clientHeight;if(!w)return;c.width=w*d;c.height=h*d;const x=c.getContext('2d');x.scale(d,d);const n=Math.floor(w/7),e=SONS[i].e,p=i==atual&&au.duration?au.currentTime/au.duration:0;for(let k=0;k<n;k++){const v=e[Math.floor(k/n*e.length)],a=Math.max(3,v*h);x.fillStyle=k/n<p?'#FFD700':'#5d5a50';x.beginPath();x.roundRect(k*7,(h-a)/2,4,a,2);x.fill()}};
 const estado=()=>{const on=!au.paused;linhas.forEach((l,i)=>{const t=i==atual&&on;l.classList.toggle('toca',t);l.setAttribute('aria-label',`${t?'Pausar':'Tocar'} ${SONS[i].n}, ${SONS[i].a}, ${SONS[i].y}`)});const b=$('.pl',bar);b.classList.toggle('toca',on);b.setAttribute('aria-label',on?'Pausar':'Tocar')};
 function toca(i){if(i==atual&&!au.paused){au.pause();return}if(i!=atual){const v=atual;atual=i;au.src=SONS[i].f;if(v>=0)pinta(v)}
- paraBeat();au.play().catch(()=>{});const s=SONS[i];$('b',bar).textContent=s.n;$('small',bar).textContent=`${s.a}, ${s.y}`;liga($('.bt',bar),`Salve, DJ Ferreira! Escutei "${s.n}" (${s.y}) no site e quero um som nessa pegada.`);bar.classList.add('on');$('#zap').classList.add('fora')}
+$$(".vs.som video").forEach(o=>o.pause());paraBeat();au.play().catch(()=>{});const s=SONS[i];$('b',bar).textContent=s.n;$('small',bar).textContent=`${s.a}, ${s.y}`;liga($('.bt',bar),`Salve, DJ Ferreira! Escutei "${s.n}" (${s.y}) no site e quero um som nessa pegada.`);bar.classList.add('on');$('#zap').classList.add('fora')}
 $('.pl',bar).onclick=()=>toca(atual);
 ['play','pause','ended'].forEach(e=>au.addEventListener(e,()=>{estado();if(e=='ended'){pinta(atual);fecha()}}));
 const fecha=()=>{bar.classList.remove('on');$('#zap').classList.remove('fora')};
@@ -276,6 +279,8 @@ if(calmo){corte=.4;desenha(0)}requestAnimationFrame(calmo?function l(a){const v=
 $$('[data-o]').forEach(s=>{const k=+s.dataset.o;let o='';if(k==1){let d='M0 46';for(let x=4;x<=600;x+=4)d+=`L${x} ${46+(ru(x)-.5)*18*(1+2*Math.abs(Math.sin(x*.02)))}`;o=`<path d="${d}" fill="none" stroke="#000" stroke-width="2"/>`}else for(let x=0;x<600;x+=12){const h=(k==2?.35:.55)*90*(.35+Math.abs(Math.sin(x*.031)))*(.7+.5*ru(x));o+=`<rect x="${x}" y="${46-Math.min(90,h)/2}" width="7" height="${Math.min(90,h)}" rx="3" fill="${k==3&&ru(x+3)>.72?'#FF3131':'#000'}"/>`}s.innerHTML=o});
 /* entrada e vídeos */
 const io=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vi');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8%'});$$('.sobe').forEach(e=>io.observe(e));
-const vo=new IntersectionObserver(l=>l.forEach(e=>{e.isIntersecting&&!calmo?e.target.play().catch(()=>{}):e.target.pause()}),{threshold:.3});$$('video').forEach(v=>{vo.observe(v);if(calmo)v.controls=true});
+const vo=new IntersectionObserver(l=>l.forEach(e=>{e.isIntersecting&&!calmo?e.target.play().catch(()=>{}):e.target.pause()}),{threshold:.3});$$('video').forEach(v=>vo.observe(v));
+/* lyric com som: troca o trecho leve pelo video de WhatsApp */
+$$('.vs button').forEach(b=>b.onclick=()=>{const cx=b.parentNode,v=$('video',cx);$$('.vs.som video').forEach(o=>o.pause());if(!au.paused){au.pause();fecha()}paraBeat();vo.unobserve(v);cx.classList.add('som');v.src=v.dataset.c;v.muted=false;v.loop=false;v.controls=true;v.onplay=()=>$$('.vs.som video').forEach(o=>o!=v&&o.pause());v.play().catch(()=>{});v.focus()});
 </script>
 </body></html>
